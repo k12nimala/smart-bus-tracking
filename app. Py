@@ -1,0 +1,30 @@
+
+from flask import Flask, jsonify, request
+
+app = Flask(__name__)
+
+buses = [
+    {
+        "bus_no": "101",
+        "route": "Chennai to Tambaram",
+        "location": "Guindy",
+        "status": "Running"
+    },
+    {
+        "bus_no": "102",
+        "route": "Chennai to Velachery",
+        "location": "Adyar",
+        "status": "Running"
+    }
+]
+
+@app.route("/")
+def home():
+    return "Smart Bus Tracking Backend Running!"
+
+@app.route("/buses")
+def get_buses():
+    return jsonify(buses)
+
+if __name__ == "__main__":
+    app.run(debug=True)
