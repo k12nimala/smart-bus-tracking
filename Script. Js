@@ -1,0 +1,14 @@
+
+function searchBus() {
+    let busNumber = document.getElementById("busNumber").value;
+
+    if (busNumber === "") {
+        alert("Please enter bus number");
+    }
+    else if (busNumber === "21G") {
+        alert("Bus: 21G\nRoute: Tambaram to Chennai\nEstimated Arrival: 10 minutes");
+    }
+    else {
+        alert("Bus not found!");
+    }
+}
